@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hi, I'm Muhammad Sarfaraz Khan 👋
 
-<!--
-**Muhammad-Sarfaraz-2006/Muhammad-Sarfaraz-2006** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### About Me
+- 🎓 I'm a student and aspiring Frontend Web Developer.
+- 💻 I'm learning HTML, CSS, JavaScript and React.
+- 🚀 I'm also exploring Git, GitHub and Firebase.
+- 🌱 Currently improving my programming and problem-solving skills.
+- 🎯 My goal is to become a professional Frontend Developer.
 
-Here are some ideas to get you started:
+### My Projects
+- **Umeed Foundation** – A student-help website project.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Technologies I'm Learning
+- HTML
+- CSS
+- JavaScript
+- React
+- Git & GitHub
+- Firebase
+
+### Connect With Me
+- GitHub: [My GitHub Profile](https://github.com/Muhammad-Sarfaraz-2006)
+
+---
+
+⭐ Thanks for visiting my profile!
